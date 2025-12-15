@@ -1,0 +1,27 @@
+# Configurazione default per db-growth-plotter
+# Easy CQS - Proiezione crescita database
+
+# Volume pratiche
+annual_new_pratiche: 46056        # nuove pratiche per anno
+
+# Dimensione dati
+state_size_kb: 0.175              # dimensione media di 1 state salvato (KB, post-compressione)
+                                  # Nota: 35 KB / 200 = 0.175
+
+# Transazioni pre-vendita
+pre_vendita_txs: 6                # burst iniziale nell'anno 0
+
+# Transazioni post-vendita
+post_vendita_txs_per_year: 24     # transazioni annue (2/mese)
+post_vendita_years: 13            # durata attività post-vendita (anni)
+
+# Proiezione
+horizon_years: 30                 # orizzonte di proiezione (anni)
+
+# Opzioni
+include_pre_in_year0: true        # conta burst pre-vendita nell'anno di creazione
+onchain_fraction: 1.0             # frazione dati on-chain (< 1.0 per simulare riduzione)
+
+# Archiviazione
+archive_enabled: true             # abilita archiviazione automatica
+archive_after_years: 13           # anni dopo cui archiviare la coorte
